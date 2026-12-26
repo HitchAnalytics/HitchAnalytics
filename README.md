@@ -1,4 +1,4 @@
-**Hello, I'm Hitch!**
+**Hello, I'm Omodunke!**
 
 **Aspiring Data Analyst|Business Problem Solver**
 
