@@ -16,6 +16,7 @@ I'm passionate about using data to uncover insigts, solve business problems and 
 
 **RetailPro Supermarket Performance Analsis**
 Analyzed supermarket sales data to evaluate product performance, regional trends and business profitability.
+[View Project on GitHub](https://github.com/HitchAnalytics/RetailPro-Supermarket-Analysis)
 
 **My Mission**
 To transform raw data into meaningful insghts that help businesses make smarter decisions.
