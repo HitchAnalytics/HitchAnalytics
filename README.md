@@ -1,4 +1,4 @@
-**Hello, I'm Mayowa!**
+**Hello, I'm Hitch!**
 
 **Aspiring Data Analyst|Business Problem Solver**
 
